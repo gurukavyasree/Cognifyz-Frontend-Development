@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognifyz | Frontend Internship</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+            min-height: 100vh;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        h1 {
+            color: #29245c;
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            color: #444;
+            font-size: 17px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            color: #393185;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #6254c7;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 25px;
+        }
+
+        .btn:hover {
+            background: #393185;
+        }
+
+        footer {
+            margin-top: 40px;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Cognifyz Frontend Development</h1>
+
+        <p class="subtitle">
+            Welcome to my Front-End Development Internship Projects!
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>Level 1</h2>
+                <p>Beginner Tasks</p>
+                <a class="btn" href="Level-1-Beginner/index.html">View Project</a>
+            </div>
+
+            <div class="card">
+                <h2>Level 2</h2>
+                <p>Intermediate Tasks</p>
+                <a class="btn" href="Level-2-Intermediate/index.html">View Project</a>
+            </div>
+
+            <div class="card">
+                <h2>Level 3</h2>
+                <p>Advanced Tasks</p>
+                <a class="btn" href="Level-3-Advanced/index.html">View Project</a>
+            </div>
+
+            <div class="card">
+                <h2>Level 4</h2>
+                <p>Expert Tasks</p>
+                <a class="btn" href="Level-4-Expert/index.html">View Project</a>
+            </div>
+
+        </div>
+
+        <footer>
+            <p>Developed by Guru Kavya Sree</p>
+            <p>Cognifyz Technologies Internship – 2026</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
