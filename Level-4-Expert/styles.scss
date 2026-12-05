@@ -1,0 +1,47 @@
+$ink: #29283a;
+$muted: #6e6b7b;
+$pink: #d96e91;
+$cream: #fffaf4;
+
+body {
+  color: $ink;
+  background: $cream;
+  font-family: Arial, sans-serif;
+
+  .navbar-brand span, h1 span, .eyebrow { color: $pink; }
+
+  .hero-art {
+    min-height: 260px;
+    border-radius: 48%;
+    background: #e7ddff;
+    display: grid;
+    place-items: center;
+    font-size: 5rem;
+    padding: 25px;
+
+    p {
+      font-size: 1.2rem;
+      color: $ink;
+      text-align: center;
+    }
+  }
+
+  .feature-card {
+    background: white;
+    border: 1px solid #f1e8ed;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(48, 40, 59, .07);
+
+    h2 { font-size: 1.35rem; }
+    p { color: $muted; line-height: 1.7; }
+  }
+
+  .btn-primary-custom {
+    background: $pink;
+    color: white;
+    border-radius: 30px;
+    padding: 12px 22px;
+    border: 0;
+  }
+}

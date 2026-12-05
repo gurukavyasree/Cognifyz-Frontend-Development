@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloomSpace | Level 3</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>BloomSpace<span>.</span></h1><p>Live posts and a validated contact form</p></header>
+  <main class="container">
+    <section><h2>Little updates from the web</h2><p>Posts are fetched from the JSONPlaceholder public API.</p>
+      <button id="loadPosts">Load latest posts</button><div id="posts" class="posts" aria-live="polite">Tap the button to fetch posts.</div>
+    </section>
+    <section class="form-card"><h2>Send a little note</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Your name</label><input id="name" required minlength="2" placeholder="Enter your name"><small class="error">Please enter at least 2 characters.</small>
+        <label for="email">Email address</label><input id="email" type="email" required placeholder="name@example.com"><small class="error">Please enter a valid email address.</small>
+        <label for="message">Message</label><textarea id="message" required minlength="10" placeholder="Write at least 10 characters"></textarea><small class="error">Please write at least 10 characters.</small>
+        <button type="submit">Submit message</button><p id="feedback" role="status"></p>
+      </form>
+    </section>
+  </main><script src="script.js"></script>
+</body>
+</html>
